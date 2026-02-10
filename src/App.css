@@ -7,6 +7,7 @@ header {
   position: sticky;
   top: 0px;
   z-index: 100;
+  background-color: #F6F0EA;
 }
 body {
   overflow-x: hidden;
@@ -14,7 +15,6 @@ body {
 }
 section.header {
   padding: 27px 0px;
-  background-color: white;
 }
 section.header section {
   width: 85%;
@@ -231,8 +231,13 @@ div.dropdown-container p:hover, .link:hover {
   padding: 50px 30px ;
   position: relative;
   top: 150px;
-  bottom: 300px;
 }
+.aboutdiv2 {
+  text-align: left;
+  top: -200px;
+  z-index: 10;
+}
+
 .second h1 {
   font-size: 48px;
   font-family: "Raleway", sans-serif;
@@ -246,8 +251,18 @@ div.dropdown-container p:hover, .link:hover {
   gap: 40px;
   margin-top: 50px;
 }
+.aboutdiv2 > div {
+  gap: 20px;
+  align-items: flex-start;
+}
 .better {
   width: 30%;
+}
+.aboutbetter {
+  width: 25%;
+}
+.aboutdiv2 h1 {
+  text-align: center;
 }
 .better h2, .better p {
   color: #FFFFFF;
@@ -469,6 +484,199 @@ div.dropdown-container p:hover, .link:hover {
 
 
 
+/* About Page */
+.about {
+  background-color: #F5EBEB;
+}
+.aboutdiv1 {
+  width: 85%;
+  margin: auto;
+}
+.aboutdiv1 img {
+  width: 100%;
+}
+.way {
+  margin-top: 50px;
+  background-color: #FFFFFF;
+  position: relative;
+  z-index: 1;
+  margin-top: -300px;
+  padding: 200px 0px 50px;
+}
+.way div {
+  width: 85%;
+  margin: auto;
+  text-align: center;
+}
+.way div h1 {
+  font-size: 48px;
+  font-family: "Raleway", sans-serif;
+  font-weight: 800;
+  color: #131313;
+}
+.way div p {
+  font-size: 19.2px;
+  font-family: "Raleway", sans-serif;
+  font-weight: 400;
+  color: #131313;
+  width: 90%;
+  margin: 20px auto 20px;
+}
+.video {
+  background-color: #F4F8FF;
+}
+.video > div {
+  width: 85%;
+  margin: auto;
+  padding: 50px 0px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.video > div  div {
+  width: 45%;
+}
+.video > div  div img {
+  width: 100%;
+  cursor: pointer;
+}
+.watch, .receive {
+  text-decoration: none;
+  border-radius: 10px;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  display: inline-block;
+  margin-top: 70px;
+}
+.watch {
+  margin-right: 20px;
+  color: #FFFFFF;
+  background-color: #EC7425;
+  padding: 10px 20px;
+}
+.receive {
+  border: 2px solid #EC7425;
+  color: #EC7425;
+  padding: 8px 15px;
+}
+.video > div  div:nth-child(2) {
+  text-align: left;
+  width: 50%;
+
+}
+.video > div  div h1 {
+  font-size: 32px;
+  font-family: "Raleway", sans-serif;
+  font-weight: 800;
+  color: #131313;
+}
+.video > div  div p {
+  font-size: 19.2px;
+  font-family: "Raleway", sans-serif;
+  font-weight: 600;
+  color: #131313;
+  margin-top: 10px;
+}
+.video > div  div ul {
+  padding-left: 0px;
+  list-style-position: outside;
+  padding-left: 40px;
+}
+.video > div  div  p.mission {
+  background-color: #D1DAE6;
+  color: #1B4581;
+  border-radius: 5px;
+  padding: 15px 35px;
+}
+.leadership > div {
+  width: 85%;
+  margin: auto;
+  padding: 50px 0px;
+  text-align: center;
+
+}
+.leadership > div h1 {
+  font-size: 48px;
+  font-family: "Raleway", sans-serif;
+  font-weight: 800;
+  color: #131313;
+}
+.leadership > div p {
+  font-size: 19.2px;
+  font-family: "Raleway", sans-serif;
+  font-weight: 400; 
+  color: #0D0D0D;
+  width: 75%;
+  margin: 20px auto 0px;
+}
+.leadership > div h2 {
+  font-size: 32px;
+  font-family: "Raleway", sans-serif;
+  font-weight: 800;
+  color: #131313;
+  margin-top: 50px;
+}
+.leadership > div > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 50px;
+}
+.management {
+  width: 25%;
+  background-color: #FFFFFF;
+  border-radius: 10px;
+  padding-bottom: 30px;
+}
+.management > img {
+  width: 100%;
+}
+.management h2 {
+  font-size: 20px;
+  font-family: "Raleway", sans-serif;
+  font-weight: 600;
+  color: #131313;
+  margin-top: 15px;
+}
+.management .name {
+  font-size: 15px;
+  font-family: "Raleway", sans-serif;
+  font-weight: 600;
+  color: #1B4581;
+  margin-top: 10px;
+}
+.management .post {
+  color: #131313;
+  font-weight: 400;
+  font-family: "Raleway", sans-serif;
+  font-size: 16px;
+}
+.profile {
+  text-decoration: none;
+  display: block;
+}
+.view {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 40%;
+  margin: 20px auto 0px;
+}
+.management .profile .view p {
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  color: #EC7425;
+  margin-top: 0px;
+}
+
+
+
+
+
+
 /* Footer */
 
 .footer {
@@ -604,6 +812,43 @@ div.dropdown-container p:hover, .link:hover {
     flex-wrap: wrap;
   }
 
+
+  /* About Page */
+
+  
+  .way {
+    margin-top: -150px;
+    padding: 120px 0 40px;
+  }
+
+  .video > div {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .video > div div {
+    width: 100%;
+  }
+
+  .video > div div:nth-child(2) {
+    width: 100%;
+    text-align: left;
+  }
+
+  .leadership > div > div {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .management {
+    width: 45%;
+  }
+
+
+
+
+
+
 }
 
 
@@ -699,6 +944,59 @@ div.dropdown-container p:hover, .link:hover {
     justify-content: center;
   }
 
+
+  /* About Page */
+
+  
+  .aboutdiv1,
+  .way div,
+  .video > div,
+  .leadership > div {
+    width: 92%;
+  }
+
+  .way {
+    margin-top: -80px;
+    padding: 100px 0 40px;
+  }
+
+  .way div h1,
+  .leadership > div h1 {
+    font-size: 32px;
+  }
+
+  .way div p,
+  .leadership > div p {
+    font-size: 16px;
+    width: 100%;
+  }
+
+  .video > div div h1 {
+    font-size: 24px;
+  }
+
+  .video > div div p {
+    font-size: 16px;
+  }
+
+  .video > div div ul {
+    padding-left: 20px;
+  }
+
+  .management {
+    width: 100%;
+  }
+
+  .leadership > div > div {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .view {
+    width: 70%;
+  }
+
+
 }
 
 
@@ -725,5 +1023,24 @@ div.dropdown-container p:hover, .link:hover {
   .product p {
     font-size: 14px;
   }
+
+  /* About Page  */
+
+  .way div h1,
+  .leadership > div h1 {
+    font-size: 26px;
+  }
+
+  .video > div div h1 {
+    font-size: 20px;
+  }
+
+  .watch,
+  .receive {
+    width: 100%;
+    text-align: center;
+    margin-top: 20px;
+  }
+
 
 }

@@ -7,30 +7,30 @@ import { FiMenu, FiX } from "react-icons/fi";
 const NavBar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
     const Tutoring = [
-        { label: '1-to-1 Tutoring', to: '#' },
-        { label: 'Homework Support', to: '#' },
-        { label: 'Exam Prep', to: '#' },
-        { label: 'Summer School', to: '#' },
-        { label: 'Become a Tutor', to: '#' }
+        { label: '1-to-1 Tutoring', href: '#' },
+        { label: 'Homework Support', href: '#' },
+        { label: 'Exam Prep', href: '#' },
+        { label: 'Summer School', href: '#' },
+        { label: 'Become a Tutor', href: '#' }
     ];
     const Languages = [
-        { label: 'Yoruba', to: '#' },
-        { label: 'French', to: '#' }
+        { label: 'Yoruba', href: '#' },
+        { label: 'French', href: '#' }
     ];
     const ForSchools = [
-            { label: 'SchoolConnect', to: '#' },
-            { label: 'Free Resources', to: '#' },
-            { label: 'High School Math', to: '#' },
-            { label: 'High School Physics', to: '#' },
-            { label: 'High School Biology', to: '#' },
-            { label: 'High School Chemistry', to: '#' }
+            { label: 'SchoolConnect', href: '#' },
+            { label: 'Free Resources', href: '#' },
+            { label: 'High School Math', href: '#' },
+            { label: 'High School Physics', href: '#' },
+            { label: 'High School Biology', href: '#' },
+            { label: 'High School Chemistry', href: '#' }
     ];
     const About = [
-              { label: 'About BrightHAT', to: '/about' },
-              { label: 'Testimonials', to: '#' },
-              { label: 'Careers', to: '#' },
-              { label: 'Contact Us', to: '#' },
-              { label: 'FAQs', to: '#' },
+              { label: 'About BrightHAT', href: '/about' },
+              { label: 'Testimonials', href: '#' },
+              { label: 'Careers', href: '#' },
+              { label: 'Contact Us', href: '#' },
+              { label: 'FAQs', href: '#' },
     ];
     
     return (

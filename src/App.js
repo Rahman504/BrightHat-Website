@@ -1,8 +1,9 @@
 import NavBar from "./components/header";
 import Footer from "./components/footer";
 import './App.css';
-import Main from "./components/main";
+import Home from "./pages/home";
 import { Routes, Route } from "react-router-dom";
+import About from "./pages/about";
 function App() {
   return (
     <>
@@ -11,7 +12,8 @@ function App() {
     </header>
     <main>
         <Routes>
-            <Route path="/" element={<Main/>}/>
+            <Route path="/" element={<Home/>}/>
+            <Route path="/about" element={<About/>}/>
 
         </Routes>
     </main>
